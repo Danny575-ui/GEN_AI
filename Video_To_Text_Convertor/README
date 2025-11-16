@@ -1,0 +1,33 @@
+# Video to Text & Subtitles Converter
+
+This tool converts any video file into:
+
+- A full text transcript (`.txt`)
+- Subtitle file (`.srt`) with timestamps
+
+It uses **OpenAI Whisper (local model, offline)** to transcribe audio.
+
+---
+
+## Features
+- Extracts audio from video (WAV 16k mono)
+- Automatically splits long audio into 5-minute chunks
+- Transcribes each chunk with Whisper
+- Reconstructs full transcript with proper ordering
+- Generates `.srt` subtitle file
+- Works offline after installing Whisper & ffmpeg
+- Supports all video/audio formats (mp4, mkv, mov, wav, mp3, etc.)
+
+---
+
+## Installation
+
+Install ffmpeg (required):
+
+### Windows
+Download from: https://ffmpeg.org/download.html  
+Add `ffmpeg/bin` to PATH.
+
+### Mac
+```bash
+brew install ffmpeg
